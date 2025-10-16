@@ -1,0 +1,6 @@
+torch
+numpy
+web3
+cryptography
+flask
+torchvision

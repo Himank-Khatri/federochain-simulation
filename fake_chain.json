@@ -1,0 +1,104 @@
+{
+    "initial_model_hash": "e83f0f91cb2919a332b4b4d8f4a2a57459b5dcc983c669472934d5073dc4cd5d",
+    "rounds": {
+        "1": {
+            "start_time": "2025-10-16 16:37:43.320067",
+            "previous_model_hash": "e83f0f91cb2919a332b4b4d8f4a2a57459b5dcc983c669472934d5073dc4cd5d",
+            "proofs": [
+                {
+                    "participant_id": "H2",
+                    "proof_hash": "4dc33c289893d4c32f88c986bb9bf7e099cb398a8ca3964640537cf3e110ffd9",
+                    "timestamp": "2025-10-16 16:38:05.996243"
+                },
+                {
+                    "participant_id": "H3",
+                    "proof_hash": "fc8a313ba69b2f8fb252be249c57febb3573656b6791be54ec079d20c0ca8ef7",
+                    "timestamp": "2025-10-16 16:38:06.147702"
+                },
+                {
+                    "participant_id": "H1",
+                    "proof_hash": "0fd1db4dc989249b4b5bfa19461f40c33ddf74536f882c1ca63dea8841e96dd2",
+                    "timestamp": "2025-10-16 16:38:06.225521"
+                },
+                {
+                    "participant_id": "H4",
+                    "proof_hash": "31d36072502f40555803845625ba1238c9e579297515ec4fa15cb7c78cbe4916",
+                    "timestamp": "2025-10-16 16:38:06.431056"
+                }
+            ],
+            "final_model_hash": "8ec1b127079be51de98e5722d391480d716a24d3389749611e8281ce7c9cc55a",
+            "participants": [
+                "H2",
+                "H3",
+                "H1",
+                "H4"
+            ]
+        },
+        "2": {
+            "start_time": "2025-10-16 16:38:08.043323",
+            "previous_model_hash": "8ec1b127079be51de98e5722d391480d716a24d3389749611e8281ce7c9cc55a",
+            "proofs": [
+                {
+                    "participant_id": "H3",
+                    "proof_hash": "d346fb1b81bc0e6d53fed6a35934417e67f91971c21f253e7075b98fa5ec9d32",
+                    "timestamp": "2025-10-16 16:38:28.785925"
+                },
+                {
+                    "participant_id": "H1",
+                    "proof_hash": "560e4a21dc167a4d834eed03bb9105a1d179f0b0d6852cef502629cdc66208b3",
+                    "timestamp": "2025-10-16 16:38:28.820039"
+                },
+                {
+                    "participant_id": "H2",
+                    "proof_hash": "b93670b5134b59c452c56a72f69ea7f884b92a1aeca3d204084b54cf1f00621a",
+                    "timestamp": "2025-10-16 16:38:28.854169"
+                },
+                {
+                    "participant_id": "H4",
+                    "proof_hash": "0946e432846914bc9b6358ac654a9b7b6403c708a217b4f0467fa88fefc4ac40",
+                    "timestamp": "2025-10-16 16:38:28.979075"
+                }
+            ],
+            "final_model_hash": "d355b0ef6873c1e939995d3e6313d10baac242183f2fa3b06ee1de4cc82b3ab8",
+            "participants": [
+                "H3",
+                "H1",
+                "H2",
+                "H4"
+            ]
+        },
+        "3": {
+            "start_time": "2025-10-16 16:38:30.371091",
+            "previous_model_hash": "d355b0ef6873c1e939995d3e6313d10baac242183f2fa3b06ee1de4cc82b3ab8",
+            "proofs": [
+                {
+                    "participant_id": "H2",
+                    "proof_hash": "9532db17cdff7f8bc348eb1f2c83fe6353c7fcf2a48392e0e77d7c7195ce9ef3",
+                    "timestamp": "2025-10-16 16:38:51.359357"
+                },
+                {
+                    "participant_id": "H3",
+                    "proof_hash": "da31e0ee14287424c5924291fff29678932046959e3bdacb997c3c4de011fa4b",
+                    "timestamp": "2025-10-16 16:38:51.425524"
+                },
+                {
+                    "participant_id": "H1",
+                    "proof_hash": "179697b50a5ead7c8f11e9b23f42ea0acfeb2196f59e4d8ee0cbd273226b59af",
+                    "timestamp": "2025-10-16 16:38:51.528218"
+                },
+                {
+                    "participant_id": "H4",
+                    "proof_hash": "994acc8ff3c1f583d9ee594e3af79db6a5a5b55e6b07f07dc2818c9fde96d4ec",
+                    "timestamp": "2025-10-16 16:38:51.728328"
+                }
+            ],
+            "final_model_hash": "e269e3a938849566ba10b5ca21822ec12d3cec33476f09127f6a02e24bae3ce9",
+            "participants": [
+                "H2",
+                "H3",
+                "H1",
+                "H4"
+            ]
+        }
+    }
+}
